@@ -2,13 +2,17 @@
   "name": "tweedegolf-rust-training",
   "private": true,
   "dependencies": {
-    "@slidev/cli": "^53.1",
+    "@slidev/cli": "^53.2",
     "@slidev/theme-default": "*",
     "@slidev/theme-seriph": "*",
     "slidev-theme-teach-rs": "0.0.1",
     "mermaid": "*",
     "slidev-theme-tweedegolf": "https://github.com/tweedegolf/slidev-theme-tweedegolf.git",
     "playwright-chromium": "*"
+  },
+  "overrides": {
+    "dompurify": "^3.5.2",
+    "image-size": "^2.4.0"
   },
   "scripts": {
     "build": "slidev build",
