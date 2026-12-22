@@ -4,7 +4,7 @@
 
 This is the **open-source Rust training material** we use for our professional multi-day (embedded) Rust training programs.
 
-We have been developing this material in the open **since 2023** and have used it to deliver **over 15 customized in-company training sessions** since then.
+We have been developing this material in the open **since 2023** and have used it to deliver **over 20 customized in-company training sessions** since then.
 
 The material comprises several modules based on the material of the **[teach-rs](https://trifectatech.org/initiatives/education/) project** (now part of [Trifecta Tech Foundation](https://trifectatech.org)) that we previously co-developed and that we contribute back to when improvements are made.
 
