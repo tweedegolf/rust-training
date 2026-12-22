@@ -8,7 +8,7 @@ exclude = [
     '^https://lib.rs/$', # lib.rs is blocking access from GitHub actions
     # These return 403 to anything that is not a browser
     '^https://docs.nordicsemi.com/',
-    '^https://www.scaleway.com/',
+    '^https://(www|console).scaleway.com/',
     '^https://[a-z]+.linkedin.com/',
     '^https://upload.wikimedia.org/', # rate limits generic clients with 429
     '^http://0.0.0.0',
