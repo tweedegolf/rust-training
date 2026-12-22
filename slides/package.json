@@ -10,6 +10,10 @@
     "slidev-theme-tweedegolf": "https://github.com/tweedegolf/slidev-theme-tweedegolf.git",
     "playwright-chromium": "*"
   },
+  "overrides": {
+    "dompurify": "^3.5.2",
+    "image-size": "^2.4.0"
+  },
   "scripts": {
     "build": "slidev build",
     "dev-1_1": "slidev 1_1-introduction.md",
